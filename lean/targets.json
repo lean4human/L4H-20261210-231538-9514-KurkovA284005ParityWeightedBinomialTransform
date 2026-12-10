@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-231538-9514-KurkovA284005ParityWeightedBinomialTransform",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does the following identity hold for every natural number \\(n\\), including zero?\n\\[\na(n)=\\sum_{k=0}^{n}\\left(\\binom{n}{k}\\bmod 2\\right)b(k).\n\\]\nHere \\(a\\) and \\(b\\) are defined below. Reduce each binomial coefficient modulo two, then take the products and the sum in the natural numbers.",
+          "title": "Kurkov’s parity-weighted binomial transform conjecture for OEIS A284005",
+          "value": "The identity relates products of binary prefix weights to counts of permutations with prescribed excedance positions by selecting terms according to the parity of binomial coefficients."
+        },
+        "zh": {
+          "statement": "对每个自然数 \\(n\\)（含零），下列恒等式是否成立？\n\\[\na(n)=\\sum_{k=0}^{n}\\left(\\binom{n}{k}\\bmod 2\\right)b(k).\n\\]\n数列 \\(a\\) 和 \\(b\\) 定义如下。各项只对二项式系数取模二的余数，乘积与求和均在自然数中进行。",
+          "title": "库尔科夫关于 OEIS A284005 的奇偶加权二项式变换猜想",
+          "value": "此恒等式按二项式系数的奇偶性选择求和项，将二进制前缀权重的乘积与具有指定超越位置的排列计数联系起来。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mikhail Kurkov"
+        ],
+        "locator": "OEIS A284005, Formula section, contribution dated March 10, 2023.",
+        "path": "README.md",
+        "prior_credit": "Mikhail Kurkov proposed the conjecture. Antti Karttunen created the entry for the binary-weight product sequence. The formula cites the permutation-count sequence in OEIS A329369.",
+        "revision": "1e9c2f2095e21787ebb9ca1bd5d114c393b2238c",
+        "sha256": "eb591e650a654676e72ebd16e50a58673bea00d502a05a0c61883fdfc5e1b24c"
+      },
+      "state": "preparing",
+      "target_digest": "abc8b2f27aa2ca4b732d2321fe10e639310f358f54e609cae1209af30e31a9ea"
+    }
+  }
 }
