@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero the sum has just the zero term, with binomial coefficient one.",
+      "clause": "natural-index",
+      "conclusion": "The A284005 term equals the requested parity-weighted A329369 sum.",
+      "definitions": "The index selects an A284005 term and determines the summation range.",
+      "dependencies": "The forward formula and both OEIS offsets establish the index convention.",
+      "hypotheses": "The natural number binder is the only condition on the outer index.",
+      "nonvacuity": "Zero and all successor indices instantiate the binder directly.",
+      "quantifiers": "The outer quantifier covers every natural number and explicitly includes zero.",
+      "scope_and_credit": "The universal conjecture is Kurkov’s, with the earliest equivalent form in the A329369 Comments.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sole factor at zero is one. The sole factor at one is two.",
+      "clause": "binary-weight-product",
+      "conclusion": "Above one, removing the leading factor leaves the product at the integer half.",
+      "definitions": "The sum of base-two digits gives the binary weight at each truncated right shift.",
+      "dependencies": "A284005 Name, Data and Offset give the recurrence and the initial values.",
+      "hypotheses": "The recursion applies above one and the source specifies the values at zero and one.",
+      "nonvacuity": "The finite product determines a value at all indices, including the two initial values.",
+      "quantifiers": "The local sequence definition gives a natural number for every natural argument.",
+      "scope_and_credit": "Antti Karttunen created A284005, whose definition supplies the left sequence in Kurkov’s conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The width guard excludes the last position. At zero all bits vanish and only the identity has no excedance.",
+      "clause": "exact-excedance-count",
+      "conclusion": "The subtype cardinality counts each permutation with exactly the prescribed excedance set once.",
+      "definitions": "One-based position m minus i becomes zero-based j. The source bit i minus one becomes width minus one minus j.",
+      "dependencies": "A329369 revision 239 lines five and seven give the bit-position rule and strict excedance relation.",
+      "hypotheses": "The permutations have width plus one positions. Membership requires the stated equivalence between strict comparison and bit membership.",
+      "nonvacuity": "The subtype is finite, so the natural cardinality is defined at every index. At zero it contains the identity.",
+      "quantifiers": "For every natural index the subtype tests every position of each permutation.",
+      "scope_and_credit": "Kurkov created A329369. The target uses the permutation definition in that entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The one-digit convention at zero gives two positions and a unique permutation with no excedance.",
+      "clause": "padding-convention",
+      "conclusion": "Deleting that fixed position gives a bijection and preserves the count, justifying the fixed width in Lean.",
+      "definitions": "A leading zero adds a first position. Reindexing the remaining positions preserves the bit assignments and strict comparisons.",
+      "dependencies": "The fixed Trureturing padding lemma gives the count equality after deletion of the forced fixed position.",
+      "hypotheses": "The added first position is a non-excedance. A permutation must therefore fix that position.",
+      "nonvacuity": "Adding or deleting the first fixed position acts on finite sets of qualifying permutations.",
+      "quantifiers": "The count uses the shortest width at each index, with a single binary digit at zero.",
+      "scope_and_credit": "Padding explains the width convention for the A329369 term in Kurkov’s transform.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both endpoints have binomial coefficient one. They coincide at zero and contribute one summand there.",
+      "clause": "forward-parity-sum",
+      "conclusion": "The A284005 value on the left equals the sum of parity-weighted A329369 values on the right in natural arithmetic.",
+      "definitions": "The parity remainder of each binomial coefficient multiplies the corresponding A329369 term.",
+      "dependencies": "A284005 Formula line 244 gives the forward equality. Lucas parity and Boolean inversion link the earlier inverse.",
+      "hypotheses": "The two sequences are fixed by definition and the equality is the entire conclusion.",
+      "nonvacuity": "All operands have natural values, and the finite summation includes the zero term.",
+      "quantifiers": "For each natural outer index, the sum covers the natural indices from zero through that index.",
+      "scope_and_credit": "Kurkov posed the equivalent inverse in 2021 and supplied the forward form in 2023.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "59042568b98fa71fbe2ac98f2ce7e7e87e46cec9dcaee1799308a88f80795346",
+  "repository": "lean4human/L4H-20261210-231538-9514-KurkovA284005ParityWeightedBinomialTransform",
+  "reviewer_operation": "site-review-qVCHF-Je3SH3eWWx88mcxDRdGs5C5DSweH17dG28d-c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The clauses cover the universal domain, the binary-weight recurrence with both initial values, the exact strict-excedance count and its padding convention, and the inclusive forward sum with parity applied to each binomial coefficient. Lucas parity and Boolean Möbius inversion identify the 2021 inverse and 2023 forward forms as the same conjecture. The bilingual statement and assumptions specify the same equality, boundary conventions, and natural arithmetic.",
+  "source_digest": "149b3ae71a5406d9ef18083b166c552ed91192d8f145fd34a6f1efe04d61a23b",
+  "target_id": "proposition"
+}

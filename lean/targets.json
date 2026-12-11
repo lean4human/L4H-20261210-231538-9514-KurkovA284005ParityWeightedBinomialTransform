@@ -24,6 +24,30 @@
           "value": "此恒等式按二项式系数的奇偶性选择求和项，将二进制前缀权重的乘积与具有指定超越位置的排列计数联系起来。"
         }
       },
+      "review": {
+        "boundary_cases": "The zero-index sum has one term and both sequences start with one. The two endpoint terms at index one sum to two, the value of the left sequence there.",
+        "correspondence": {
+          "conclusion": "The left sequence value equals a sum of permutation counts weighted by the parity of individual binomial coefficients. The sum includes both endpoints and uses natural arithmetic.",
+          "correspondence": "The finite product implements the recurrence and both initial values. Zero-based positions preserve strict excedances. The finite sum uses the source endpoints and parity weights.",
+          "definitions": "The left sequence multiplies one plus the number of one bits at successive right shifts. The right sequence counts permutations whose strict excedance set equals the set prescribed by the binary digits.",
+          "hypotheses": "Both sequences use natural indices starting at zero. The proposition covers every natural index without additional premises.",
+          "reviewer": "site-review-qVCHF-Je3SH3eWWx88mcxDRdGs5C5DSweH17dG28d-c",
+          "scope": "The target covers the whole conjecture in forward form. The low-bit and April identities and the signed factorial-power and row-sum conjectures have separate source coordinates.",
+          "source_statement": "The forward identity appears in OEIS A284005 on March 10, 2023. Its equivalent inverse is Kurkov’s December 15, 2021 conjecture in the Comments of A329369."
+        },
+        "dependencies": "The OEIS entries supply the definitions and conjecture. Lucas parity and Boolean inversion account for the equivalence of the sources. The Lean target uses Mathlib and local sequence definitions.",
+        "domains": "Natural sequence indices and arithmetic, binary digits, and permutations on a finite set with one more element than the binary width.",
+        "evidence": {
+          "audit_sha256": "5a85144113b5a19cfcd916a9b29f69681f8d5d4188bb16dbf15841d87374f8ba",
+          "owner_pull_request": 1,
+          "proposal_sha256": "59042568b98fa71fbe2ac98f2ce7e7e87e46cec9dcaee1799308a88f80795346"
+        },
+        "nonvacuity": "Every natural index is allowed. The binary weight product, the finite permutation cardinality, and the finite sum all give defined natural numbers.",
+        "preparer": "site-publication-bf82c96f5eda14ca5da3099d6d3e40f0efb49559",
+        "reviewer": "site-review-qVCHF-Je3SH3eWWx88mcxDRdGs5C5DSweH17dG28d-c",
+        "source_sha256": "149b3ae71a5406d9ef18083b166c552ed91192d8f145fd34a6f1efe04d61a23b",
+        "target_digest": "abc8b2f27aa2ca4b732d2321fe10e639310f358f54e609cae1209af30e31a9ea"
+      },
       "source": {
         "authors": [
           "Mikhail Kurkov"
@@ -34,7 +58,7 @@
         "revision": "bf82c96f5eda14ca5da3099d6d3e40f0efb49559",
         "sha256": "149b3ae71a5406d9ef18083b166c552ed91192d8f145fd34a6f1efe04d61a23b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "abc8b2f27aa2ca4b732d2321fe10e639310f358f54e609cae1209af30e31a9ea"
     }
   }
