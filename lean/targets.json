@@ -28,11 +28,11 @@
         "authors": [
           "Mikhail Kurkov"
         ],
-        "locator": "OEIS A284005, Formula section, contribution dated March 10, 2023.",
+        "locator": "OEIS A329369, revision 239, Comments, Conjecture 2, line 10, December 15, 2021. Forward form in OEIS A284005, Formula, archived HTML line 244, March 10, 2023.",
         "path": "README.md",
-        "prior_credit": "Mikhail Kurkov proposed the conjecture. Antti Karttunen created the entry for the binary-weight product sequence. The formula cites the permutation-count sequence in OEIS A329369.",
-        "revision": "1e9c2f2095e21787ebb9ca1bd5d114c393b2238c",
-        "sha256": "eb591e650a654676e72ebd16e50a58673bea00d502a05a0c61883fdfc5e1b24c"
+        "prior_credit": "Mikhail Kurkov created OEIS A329369 and posed the inverse-transform conjecture there. He later gave the forward form in OEIS A284005. Antti Karttunen created the A284005 entry.",
+        "revision": "bf82c96f5eda14ca5da3099d6d3e40f0efb49559",
+        "sha256": "149b3ae71a5406d9ef18083b166c552ed91192d8f145fd34a6f1efe04d61a23b"
       },
       "state": "preparing",
       "target_digest": "abc8b2f27aa2ca4b732d2321fe10e639310f358f54e609cae1209af30e31a9ea"
